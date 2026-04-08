@@ -11,7 +11,7 @@
     "lint:fix": "prettier --write '**/*.{js,ts}'"
   },
   "dependencies": {
-    "@hono/node-server": "^1.15.1",
+    "@hono/node-server": "^1.19.13",
     "@hono/otel": "^1.0.1",
     "@hono/swagger-ui": "^0.5.2",
     "@mastra/core": "latest",
@@ -23,7 +23,7 @@
     "@opentelemetry/instrumentation": "^0.208.0",
     "@opentelemetry/semantic-conventions": "1.38.0",
     "dotenv": "^17.2.3",
-    "hono": "^4.11.3",
+    "hono": "^4.12.12",
     "zod": "^4.1.13"
   },
   "devDependencies": {
