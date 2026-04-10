@@ -13,8 +13,8 @@
     "@ai-sdk/openai": "latest",
     "@mastra/core": "latest",
     "@mastra/hono": "latest",
-    "@hono/node-server": "^1.14.3",
-    "hono": "^4.11.3",
+    "@hono/node-server": "^1.19.13",
+    "hono": "^4.12.12",
     "zod": "^3.25.76"
   },
   "devDependencies": {
