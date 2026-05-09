@@ -18,7 +18,7 @@ importers:
     devDependencies:
       '@hono/otel':
         specifier: ^1.0.1
-        version: 1.1.0(hono@4.11.3)
+        version: 1.1.0(hono@4.12.18)
       '@types/node':
         specifier: ^20.19.0
         version: 20.19.27
@@ -54,7 +54,7 @@ importers:
         version: 3.0.0(@opentelemetry/api@1.9.0)(@opentelemetry/core@2.2.0(@opentelemetry/api@1.9.0))(@opentelemetry/resources@2.2.0(@opentelemetry/api@1.9.0))(@opentelemetry/sdk-trace-base@2.2.0(@opentelemetry/api@1.9.0))
       '@hono/otel':
         specifier: ^1.0.1
-        version: 1.1.0(hono@4.11.3)
+        version: 1.1.0(hono@4.12.18)
       '@opentelemetry/api':
         specifier: ^1.9.0
         version: 1.9.0
@@ -118,13 +118,13 @@ importers:
     dependencies:
       '@hono/node-server':
         specifier: ^1.15.1
-        version: 1.19.7(hono@4.11.3)
+        version: 1.19.7(hono@4.12.18)
       '@hono/otel':
         specifier: ^1.0.1
-        version: 1.1.0(hono@4.11.3)
+        version: 1.1.0(hono@4.12.18)
       '@hono/swagger-ui':
         specifier: ^0.5.2
-        version: 0.5.3(hono@4.11.3)
+        version: 0.5.3(hono@4.12.18)
       '@mastra/core':
         specifier: link:../../../../../packages/core
         version: link:../../../../../packages/core
@@ -153,8 +153,8 @@ importers:
         specifier: ^17.2.3
         version: 17.2.3
       hono:
-        specifier: ^4.11.3
-        version: 4.11.3
+        specifier: ^4.12.18
+        version: 4.12.18
       zod:
         specifier: ^4.1.13
         version: 4.3.5
@@ -179,10 +179,10 @@ importers:
     dependencies:
       '@hono/node-server':
         specifier: ^1.19.5
-        version: 1.19.7(hono@4.11.3)
+        version: 1.19.7(hono@4.12.18)
       '@hono/otel':
         specifier: ^1.0.1
-        version: 1.1.0(hono@4.11.3)
+        version: 1.1.0(hono@4.12.18)
       '@mastra/hono-multi-instrumentation':
         specifier: workspace:*
         version: link:../instrumentation
@@ -193,8 +193,8 @@ importers:
         specifier: ^0.208.0
         version: 0.208.0(@opentelemetry/api@1.9.0)
       hono:
-        specifier: ^4.11.3
-        version: 4.11.3
+        specifier: ^4.12.18
+        version: 4.12.18
     devDependencies:
       '@types/node':
         specifier: ^20.19.0
@@ -213,10 +213,10 @@ importers:
     dependencies:
       '@hono/node-server':
         specifier: ^1.19.5
-        version: 1.19.7(hono@4.11.3)
+        version: 1.19.7(hono@4.12.18)
       '@hono/otel':
         specifier: ^1.0.1
-        version: 1.1.0(hono@4.11.3)
+        version: 1.1.0(hono@4.12.18)
       '@mastra/hono-multi-instrumentation':
         specifier: workspace:*
         version: link:../instrumentation
@@ -227,8 +227,8 @@ importers:
         specifier: ^0.208.0
         version: 0.208.0(@opentelemetry/api@1.9.0)
       hono:
-        specifier: ^4.11.3
-        version: 4.11.3
+        specifier: ^4.12.18
+        version: 4.12.18
     devDependencies:
       '@types/node':
         specifier: ^20.19.0
@@ -1240,6 +1240,7 @@ packages:
 
   glob@10.5.0:
     resolution: {integrity: sha512-DfXN8DfhJ7NH3Oe7cFmu3NCu1wKbkReJ8TorzSAFbSKrlNaQSKfIzqYqVY8zlbs2NLBbWpRiU52GX2PbaBVNkg==}
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
     hasBin: true
 
   google-auth-library@10.5.0:
@@ -1270,8 +1271,8 @@ packages:
     resolution: {integrity: sha512-+CqsMbHPiSTdtSO14O51eMNlrp9N79gmeqmXeouJOhfucAedHw9noVe/n5uJk3tbKE6a+6ZCQg3RPhVhHByAIw==}
     engines: {node: '>=18'}
 
-  hono@4.11.3:
-    resolution: {integrity: sha512-PmQi306+M/ct/m5s66Hrg+adPnkD5jiO6IjA7WhWw0gSBSo1EcRegwuI1deZ+wd5pzCGynCcn2DprnE4/yEV4w==}
+  hono@4.12.18:
+    resolution: {integrity: sha512-RWzP96k/yv0PQfyXnWjs6zot20TqfpfsNXhOnev8d1InAxubW93L11/oNUc3tQqn2G0bSdAOBpX+2uDFHV7kdQ==}
     engines: {node: '>=16.9.0'}
 
   http-proxy-agent@5.0.0:
@@ -1590,6 +1591,7 @@ packages:
 
   uuid@9.0.1:
     resolution: {integrity: sha512-b+1eJOlsR9K8HJpow9Ok3fiWOWSIcIzXodvv0rQjVoOVNpWMpxf1wZNpt4y9h10odCNrqnYp1OBzRktckBe3sA==}
+    deprecated: uuid@10 and below is no longer supported.  For ESM codebases, update to uuid@latest.  For CommonJS codebases, use uuid@11 (but be aware this version will likely be deprecated in 2028).
     hasBin: true
 
   v8-compile-cache-lib@3.0.1:
@@ -1913,19 +1915,19 @@ snapshots:
       protobufjs: 7.5.4
       yargs: 17.7.2
 
-  '@hono/node-server@1.19.7(hono@4.11.3)':
+  '@hono/node-server@1.19.7(hono@4.12.18)':
     dependencies:
-      hono: 4.11.3
+      hono: 4.12.18
 
-  '@hono/otel@1.1.0(hono@4.11.3)':
+  '@hono/otel@1.1.0(hono@4.12.18)':
     dependencies:
       '@opentelemetry/api': 1.9.0
       '@opentelemetry/semantic-conventions': 1.38.0
-      hono: 4.11.3
+      hono: 4.12.18
 
-  '@hono/swagger-ui@0.5.3(hono@4.11.3)':
+  '@hono/swagger-ui@0.5.3(hono@4.12.18)':
     dependencies:
-      hono: 4.11.3
+      hono: 4.12.18
 
   '@isaacs/cliui@8.0.2':
     dependencies:
@@ -2706,7 +2708,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  hono@4.11.3: {}
+  hono@4.12.18: {}
 
   http-proxy-agent@5.0.0:
     dependencies:
