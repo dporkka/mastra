@@ -47,7 +47,7 @@
     "prettier": "3.6.2",
     "ts-node": "10.9.2",
     "typescript": "5.9.3",
-    "vitest": "^2.0.0"
+    "vitest": "^3.2.6"
   },
   "pnpm": {
     "overrides": {

@@ -50,7 +50,7 @@
     "@rollup/plugin-node-resolve": "16.0.3",
     "@types/fs-extra": "^11.0.4",
     "@types/node": "22.13.17",
-    "esbuild": "^0.27.1",
+    "esbuild": "^0.28.1",
     "eslint": "^9.39.2",
     "mastra": "workspace:^",
     "rollup": "^4.50.2",
