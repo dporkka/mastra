@@ -21,7 +21,7 @@ packages:
 catalog:
   '@vitest/coverage-v8': 4.0.12
   '@vitest/ui': 4.0.12
-  vitest: 4.0.16
+  vitest: 3.2.6
   typescript: ^5.9.3
 
 patchedDependencies:
