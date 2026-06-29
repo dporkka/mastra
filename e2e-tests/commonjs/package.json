@@ -16,7 +16,7 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "form-data": "^2.5.4"
+    "form-data": "^2.5.6"
   },
   "resolutions": {
     "ssri": ">=6.0.2"
